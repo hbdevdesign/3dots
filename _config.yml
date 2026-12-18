@@ -1,0 +1,6 @@
+# 3Dots の公開サイト(GitHub Pages / Jekyll)。公開の手順は threedots リポジトリの docs/site-publish.md。
+title: 3Dots
+theme: jekyll-theme-primer
+# フォームを作ったら URL を入れる(空の間は「お問い合わせ」の案内を出さない)。公開前に必ず入れること。
+contact_form_ja: 'https://docs.google.com/forms/d/e/1FAIpQLSea-C2J4o5Q7MHVfrNzJH7C2M5kESedbYiRhckIQJwb-1w_7Q/viewform'
+contact_form_en: 'https://docs.google.com/forms/d/e/1FAIpQLSd9O9gX_PL6_QXIXmnVxxo-_sbb0SM_2CoobMGSnrFcI2drgA/viewform'
