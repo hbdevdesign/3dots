@@ -7,7 +7,9 @@ lang: en
 
 # 3Dots
 
-A handwritten diary for iPad and Apple Pencil that sums up your day in three lines.
+A handwritten diary for iPad and Apple Pencil where you sum up your day in three lines, on your own.
+
+Looking things up and summing them up can now be left to AI. In 3Dots, all you do is recall what happened today, pick one to three things worth keeping, sum each up in a line in your own words, and write it by hand. It takes a few minutes: a small daily habit of using your own mind.
 
 ## What you can do
 
