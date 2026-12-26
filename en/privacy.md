@@ -22,15 +22,17 @@ The developer receives **only what you send through the contact form**.
 
 The version and device details are filled in for you, but you can review, change or delete them before sending. Your diary is never added to the form.
 
+The developer can also see statistics that Apple provides to developers and that don't identify you, such as download and sales counts and, if you have agreed to share them with Apple, crash reports.
+
 There are no analytics, no tracking and no ads, and the app contains no software for those purposes.
 
 ## Where your diary is stored
 
-- Your diary is stored on your device and protected by iPadOS encryption through your device lock and passcode.
-- An entry you erase completely stays on that iPad for 30 days so you can bring it back. After 30 days it can no longer be brought back, and it is deleted at a later point, such as the next time the app starts. Diaries deleted with "Delete All Diaries on This iPad" in Settings are not kept.
+- Your diary is stored on your device. If your iPad has a passcode, it is protected by iPadOS encryption.
+- An entry you erase completely stays on the iPad for 30 days so you can bring it back. If you sync, it also stays for 30 days on each of your other iPads that receives the change. After 30 days it can no longer be brought back, and it is deleted at a later point, such as the next time the app starts. Entries deleted with "Delete All Entries on This iPad" in Settings are not kept.
 - When a day has overlapping entries and you choose which one to keep, copies of both the entry you kept and the one you didn't stay in that day's data, so your other iPads can follow the same choice. They are also included in files you export and, if you sync, they stay in your own Google Drive. The copies stay even if you later erase that day completely.
-- There is no way to delete only these copies. To delete them, set the sync option to "None", then use "Delete All Diaries on This iPad" in Settings, which deletes every diary on that iPad. If you were syncing, do the same on your other iPads and delete the data in Google Drive as described below. If the copies remain anywhere, they come back when you turn sync on again or import a file that contains them.
-- When you export your diary to a file, a temporary copy may remain in the device's temporary storage. It is removed the next time you export, and iPadOS may also remove it. "Delete All Diaries on This iPad" does not remove it.
+- There is no way to delete only these copies. To delete them, set the sync option to "None", then use "Delete All Entries on This iPad" in Settings, which deletes every entry on that iPad. If you were syncing, do the same on your other iPads and delete the data in Google Drive as described below. If the copies remain anywhere, they come back when you turn sync on again or import a file that contains them.
+- When you export your diary to a file, a temporary copy may remain in the device's temporary storage. It is removed the next time you export, and iPadOS may also remove it. "Delete All Entries on This iPad" does not remove it.
 - If you back up your iPad, for example with iCloud Backup, iPadOS includes your diary in that backup.
 - If you export your diary to a file, you choose where that file is saved or shared.
 
@@ -39,7 +41,7 @@ There are no analytics, no tracking and no ads, and the app contains no software
 The app asks you to sign in with Google only if you choose Google Drive for sync.
 
 - **Permission used**: access to the app's own private storage area in your Google Drive (`drive.appdata`). The app can't view or change your other files.
-- **Information used**: your diary data and the email address of the connected account. The email address is stored on your device and used only to show it in Settings and to tell which account is syncing.
+- **Information used**: your diary data and the email address of the connected account. The email address is stored on your device and used only to show it in Settings and to tell which account is syncing. After you stop syncing, it stays on your iPad so the app can ask you to confirm if you choose a different account next time. "Delete All Entries on This iPad" removes it.
 - **Where it is stored**: your diary is saved in your own Google Drive. It travels directly between your device and Google over an encrypted connection and never passes through a server run by the developer.
 - **Sharing**: information received from Google is never passed to the developer or any third party, and is never used for advertising.
 - **Stop syncing**: set the sync option to "None" in Settings. The diary on your device stays.
