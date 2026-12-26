@@ -7,7 +7,7 @@ lang: en
 
 # Privacy Policy
 
-Last updated: December 16, 2026
+Last updated: December 26, 2026
 
 3Dots ("the app") is a handwritten diary app. Your diary is stored only on your device and in the storage you choose yourself. The developer never receives your diary.
 
@@ -27,8 +27,11 @@ There are no analytics, no tracking and no ads, and the app contains no software
 ## Where your diary is stored
 
 - Your diary is stored on your device and protected by iPadOS encryption through your device lock and passcode.
-- An entry you erase completely stays on your device for up to 30 days so you can bring it back, and is then deleted automatically.
-- If you use iCloud Backup, iPadOS may include your diary in your Apple backup.
+- An entry you erase completely stays on that iPad for 30 days so you can bring it back. After 30 days it can no longer be brought back, and it is deleted at a later point, such as the next time the app starts. Diaries deleted with "Delete All Diaries on This iPad" in Settings are not kept.
+- When a day has overlapping entries and you choose which one to keep, copies of both the entry you kept and the one you didn't stay in that day's data, so your other iPads can follow the same choice. They are also included in files you export and, if you sync, they stay in your own Google Drive. The copies stay even if you later erase that day completely.
+- There is no way to delete only these copies. To delete them, set the sync option to "None", then use "Delete All Diaries on This iPad" in Settings, which deletes every diary on that iPad. If you were syncing, do the same on your other iPads and delete the data in Google Drive as described below. If the copies remain anywhere, they come back when you turn sync on again or import a file that contains them.
+- When you export your diary to a file, a temporary copy may remain in the device's temporary storage. It is removed the next time you export, and iPadOS may also remove it. "Delete All Diaries on This iPad" does not remove it.
+- If you back up your iPad, for example with iCloud Backup, iPadOS includes your diary in that backup.
 - If you export your diary to a file, you choose where that file is saved or shared.
 
 ## Sync with Google Drive (optional)
